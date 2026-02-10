@@ -1,0 +1,1456 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Zen Maru Gothic', sans-serif;
+  font-weight: 500;
+  background: #E6E6FA;
+  color: #333;
+  min-height: 100vh;
+  position: relative;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  width: 100vw;
+  height: 100vh;
+}
+
+.container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 15px;
+  border-radius: 0;
+  box-shadow: 0 8px 32px rgba(255, 107, 107, 0.15);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  margin-top: 0;
+  margin-bottom: 0;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background-image: url('images/2CD5028F047EA2D885711DC11B8787C7.jpg');
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  position: relative;
+  min-height: 100vh;
+  padding: 30px 15px;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* 头部样式 */
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.profile-image {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid #E6E6FA;
+  padding: 3px;
+  background-color: #E6E6FA;
+}
+
+.profile-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
+
+.profile-image video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+
+  -webkit-media-controls-picture-in-picture-button {
+    display: none !important;
+  }
+
+  -webkit-media-controls-picture-in-picture-button {
+    display: none !important;
+  }
+}
+
+.profile h1 {
+  color: #E6E6FA;
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 3px;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  letter-spacing: 1px;
+  -webkit-text-stroke: 0.5px #E6E6FA;
+}
+
+.bio {
+  color: #E6E6FA;
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 15px;
+  line-height: 1.5;
+  letter-spacing: -0.5px;
+  font-family: 'Zen Maru Gothic', sans-serif;
+}
+
+.content-section h2 {
+  color: #E6E6FA;
+  font-size: 20px;
+  font-weight: 500;
+  text-align: center;
+  margin: 15px 0;
+  text-transform: uppercase;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  letter-spacing: 1px;
+}
+
+/* 为第二个h2标题添加特殊样式 */
+.link-cards h2 {
+  color: #E6E6FA;
+  font-size: 20px;
+  font-weight: 500;
+  text-align: center;
+  margin: 3px 0;
+  text-transform: uppercase;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  letter-spacing: 1px;
+}
+
+/* 保持第一个h2标题（Social Media）的原有样式 */
+.content-section>h2 {
+  margin: 15px 0;
+}
+
+/* 卡片样式 */
+.link-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: rgb(230, 230, 250);
+  border-radius: 40px;
+  text-decoration: none;
+  color: #333;
+  margin-bottom: 15px;
+  position: relative;
+  opacity: 1;
+  transform: none;
+  box-shadow: none;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(147, 112, 219);
+  border-radius: 40px;
+  z-index: -1;
+}
+
+.x-icon {
+  position: absolute;
+  left: 20px;
+  width: 40px;
+  height: 40px;
+  background: #000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.x-icon svg {
+  width: 24px;
+  height: 24px;
+  fill: #fff;
+}
+
+.card span {
+  flex-grow: 0;
+  font-size: 20px;
+  font-weight: 500;
+  color: #4B0082;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  text-align: center;
+  letter-spacing: -0.5px;
+}
+
+/* 18+ 内容标签样式 */
+.age-restriction {
+  text-align: center;
+  color: #E6E6FA;
+  font-size: 20px;
+  font-weight: 500;
+  margin: 40px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  letter-spacing: 0.5px;
+}
+
+/* 响应式设计 */
+@media (max-width: 600px) {
+  .container {
+    padding: 15px;
+  }
+
+  .card {
+    padding: 15px;
+    border-radius: 35px;
+  }
+
+  .card::before {
+    border-radius: 35px;
+  }
+
+  .profile-image {
+    width: 120px;
+    height: 120px;
+  }
+
+  /* 在手机分辨率下调整flex容器为水平排列 */
+  .entrance-container {
+    flex-direction: row;
+    gap: 8px !important;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0;
+    position: relative;
+  }
+
+  /* 调整图片容器宽度和高度 */
+  .entrance-image {
+    width: 120px !important;
+    height: 120px !important;
+    max-width: none;
+    padding: 0;
+    margin: 0;
+    flex-shrink: 0;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .entrance-image img {
+    width: 120px !important;
+    height: 120px !important;
+    min-width: 120px !important;
+    min-height: 120px !important;
+    max-width: 120px !important;
+    max-height: 120px !important;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+
+  /* 调整提示卡片宽度 */
+  .reminder-cards {
+    width: auto;
+    padding: 0;
+    margin: 0;
+  }
+
+  .reminder-card {
+    width: 200px !important;
+    min-width: 200px !important;
+    max-width: 200px !important;
+    padding: 8px;
+    margin: 0;
+    font-size: 8px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+  }
+
+  .reminder-card span {
+    display: block;
+    width: 100%;
+    white-space: nowrap;
+    text-align: center;
+    line-height: 1.4;
+  }
+
+  .touch-warning {
+    position: absolute;
+    bottom: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    text-align: center;
+    font-size: 12px;
+    white-space: nowrap;
+    z-index: 10;
+    margin: 0;
+    padding: 0;
+  }
+
+  .guide-image {
+    max-width: 250px;
+  }
+}
+
+/* 添加中文字体 */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@700&display=swap');
+
+/* 更新欧易图标样式 */
+.ouyi-icon {
+  position: absolute;
+  left: 20px;
+  width: 40px;
+  height: 40px;
+  background: #000;
+  border-radius: 50%;
+  /* 改为圆形 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ouyi-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* 添加Telegram图标样式 */
+.telegram-icon {
+  position: absolute;
+  left: 20px;
+  width: 40px;
+  height: 40px;
+  background: #29b6f6;
+  /* Telegram的蓝色 */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.telegram-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* 确保卡片样式一致 */
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: rgb(230, 230, 250);
+  border-radius: 40px;
+  text-decoration: none;
+  color: #333;
+  margin-bottom: 15px;
+  position: relative;
+}
+
+/* 添加价格信息样式 */
+.price-info {
+  color: #E6E6FA;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  text-align: center;
+  margin: 3px 0;
+  line-height: 1.5;
+  opacity: 0.9;
+}
+
+/* 添加抖音图标样式 */
+.douyin-icon {
+  position: absolute;
+  left: 20px;
+  width: 40px;
+  height: 40px;
+  background: #000;
+  /* 抖音的黑色背景 */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.douyin-icon svg {
+  width: 32px;
+  height: 32px;
+}
+
+/* 添加淘宝图标样式 */
+.taobao-icon {
+  position: absolute;
+  left: 20px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #FF4200;
+  overflow: hidden;
+}
+
+.taobao-icon svg {
+  width: 32px;
+  height: 32px;
+}
+
+.taobao-icon svg text {
+  font-family: 'Noto Sans SC', sans-serif;
+  font-weight: bold;
+}
+
+/* 添加B站图标样式 */
+.bilibili-icon {
+  position: absolute;
+  left: 20px;
+  width: 40px;
+  height: 40px;
+  background: #00a1d6;
+  /* B站的蓝色 */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.bilibili-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* 回到顶部按钮样式 */
+.scroll-to-top {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s, visibility 0.3s;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.scroll-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.scroll-to-top svg {
+  width: 16px;
+  height: 16px;
+  fill: #333;
+}
+
+.scroll-to-top span {
+  color: #333;
+}
+
+/* 分享按钮样式 */
+.share-button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 100;
+}
+
+.share-btn {
+  background: #ffffff;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.share-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.share-btn svg {
+  color: #333;
+}
+
+/* 分享模态框样式 */
+.share-modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(5px);
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.share-modal.show {
+  display: flex;
+  opacity: 1;
+}
+
+.share-modal-content {
+  background: linear-gradient(145deg, #ffffff, #f5f5f5);
+  padding: 35px;
+  border-radius: 24px;
+  max-width: 300px;
+  width: 90%;
+  text-align: center;
+  position: relative;
+  transform: scale(0.9);
+  transition: transform 0.3s ease;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.share-modal.show .share-modal-content {
+  transform: scale(1);
+}
+
+.share-modal-content img {
+  max-width: 180px;
+  margin: 0 auto 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.share-modal-content img:hover {
+  transform: scale(1.02);
+}
+
+.share-options {
+  margin-top: 15px;
+  padding: 0 15px;
+}
+
+.share-option {
+  width: 100%;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  background: #ffffff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Noto Sans SC', sans-serif;
+  font-weight: 500;
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.share-option:hover {
+  background: #f8f8f8;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.share-option:active {
+  transform: translateY(0);
+}
+
+.share-option svg {
+  width: 20px;
+  height: 20px;
+}
+
+.close-share {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  border: none;
+  background: rgba(255, 255, 255, 0.9);
+  font-size: 18px;
+  cursor: pointer;
+  color: #666;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.close-share:hover {
+  background: #ffffff;
+  color: #333;
+  transform: rotate(90deg);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* 提示框样式 */
+.toast {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%) translateY(100px);
+  background: rgba(0, 0, 0, 0.85);
+  color: white;
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  z-index: 2000;
+  opacity: 0;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.toast.show {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+}
+
+/* 温馨提示卡片样式 */
+.reminder-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0 auto;
+  max-width: 90%;
+  padding: 0 15px;
+  align-items: center;
+}
+
+.reminder-card {
+  background: rgb(230, 230, 250);
+  padding: 10px 15px;
+  border-radius: 40px;
+  text-align: center;
+  color: #4B0082;
+  font-size: 13px;
+  border: 1px solid rgba(230, 230, 250, 0.5);
+  box-shadow: 0 2px 10px rgba(230, 230, 250, 0.2);
+  width: 250px;
+  margin: 0 auto;
+  line-height: 1.8;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  opacity: 1;
+  transform: none;
+  position: relative;
+}
+
+.reminder-card::before {
+  content: '';
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(147, 112, 219);
+  border-radius: 40px;
+  z-index: -1;
+}
+
+.reminder-card span {
+  display: block;
+}
+
+/* 入门图片和提示卡片的flex容器样式 */
+.entrance-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin: 10px auto;
+  padding: 0 15px;
+}
+
+/* 添加媒体查询，在较小屏幕上调整 */
+@media (max-width: 1200px) {
+  .container {
+    background-size: cover;
+    /* 在较小屏幕上使用 cover */
+  }
+}
+
+/* 并排容器样式 */
+.side-by-side-container {
+  display: flex;
+  gap: 15px;
+  margin: 15px 0;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.side-by-side-item {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+}
+
+.side-by-side-box {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 45%;
+}
+
+.side-by-side-item h2 {
+  font-size: 16px;
+  margin: 6px 0;
+  text-align: center;
+}
+
+/* 主图片容器样式 - 倒膜图片 */
+.guide-image-container {
+  width: 100%;
+  margin: 10px 0;
+  text-align: center;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* 主图片样式 - 倒膜预览图 */
+.guide-image-main {
+  max-width: 70%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  display: block;
+  margin: 10px auto !important;
+}
+
+/* 指南图片通用样式 */
+.guide-image {
+  max-width: 80%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* 特定图片样式 - 倒膜预览图 */
+.guide-image-container img[src*="119C0EB839A4818224D7E010FAAEE6F0"] {
+  max-width: 60%;
+  margin: 0 auto;
+  display: block;
+  border-radius: 20px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* 特定图片样式 - 价格表图 */
+.guide-image-container img[src*="DA950CF499921E3228429B3F73BD033C"] {
+  max-width: 90%;
+  margin: 0 auto;
+  display: block;
+  border-radius: 20px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.guide-image:hover {
+  transform: scale(1.02);
+}
+
+/* 添加媒体查询以适应不同设备 */
+@media screen and (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 15px 10px;
+    box-shadow: none;
+    border: none;
+    background-size: cover;
+    min-height: 100vh;
+    overflow-y: auto;
+  }
+
+  .link-cards {
+    padding-bottom: 30px;
+  }
+
+  .guide-image {
+    max-width: 80%;
+  }
+
+  /* 移动端并排布局调整 */
+  .side-by-side-container {
+    flex-direction: row;
+    gap: 8px;
+  }
+
+  .side-by-side-item {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .side-by-side-item h2 {
+    font-size: 14px;
+    margin: 8px 0;
+  }
+
+  /* 移动端特定图片样式 - 倒膜预览图 */
+  .guide-image-container img[src*="119C0EB839A4818224D7E010FAAEE6F0"] {
+    max-width: 60%;
+  }
+
+  /* 移动端特定图片样式 - 价格表图 */
+  .guide-image-container img[src*="DA950CF499921E3228429B3F73BD033C"] {
+    max-width: 90%;
+  }
+}
+
+/* 针对 iPhone 的安全区域适配 */
+@supports (padding: max(0px)) {
+  @media screen and (max-width: 768px) {
+    .container {
+      padding-left: max(15px, env(safe-area-inset-left));
+      padding-right: max(15px, env(safe-area-inset-right));
+      padding-top: max(30px, env(safe-area-inset-top));
+      padding-bottom: max(30px, env(safe-area-inset-bottom));
+    }
+  }
+}
+
+/* 等待提示弹窗样式 */
+.waiting-modal {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(5px);
+  z-index: 9999;
+}
+
+.waiting-modal.show {
+  display: block;
+}
+
+.waiting-modal-content {
+  background: linear-gradient(145deg, #ffffff, #fff0f5);
+  padding: 35px;
+  border-radius: 24px;
+  max-width: 300px;
+  width: 90%;
+  text-align: center;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.waiting-message {
+  margin: 20px 0;
+}
+
+.waiting-message h3 {
+  color: #FF4200;
+  font-size: 24px;
+  margin-bottom: 15px;
+  font-family: 'Zen Maru Gothic', sans-serif;
+}
+
+.waiting-message p {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.5;
+  font-family: 'Zen Maru Gothic', sans-serif;
+}
+
+.close-waiting {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  border: none;
+  background: rgba(255, 255, 255, 0.9);
+  font-size: 18px;
+  cursor: pointer;
+  color: #666;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.close-waiting:hover {
+  background: #ffffff;
+  color: #333;
+  transform: rotate(90deg);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* 移动端弹窗适配 */
+@media (max-width: 768px) {
+  .waiting-modal {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+  }
+
+  .waiting-modal-content {
+    width: 85%;
+    max-width: 280px;
+    padding: 30px 20px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  }
+}
+
+.price-table-card {
+  background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+  border-radius: 24px;
+  box-shadow: 0 4px 24px rgba(147, 112, 219, 0.18);
+  padding: 16px 12px 12px 12px;
+  margin: 8px auto;
+  color: #4B0082;
+  max-width: 340px;
+  font-family: 'Zen Maru Gothic', 'Noto Sans SC', sans-serif;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.6;
+  position: relative;
+}
+
+.price-table-card .price-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 0.1em 0;
+  flex-wrap: wrap;
+  padding: 4px 8px;
+  border-radius: 10px;
+}
+
+/* 主价格项 */
+.price-table-card .price-item.price-item-main {
+  background: rgba(255, 255, 255, 0.7);
+  font-weight: 600;
+}
+
+.price-table-card .price-item.price-item-main .price-emoji {
+  font-size: 15px;
+}
+
+.price-table-card .price-item.price-item-main .price-main {
+  font-size: 15px;
+  font-weight: 700;
+  color: #6b21a8;
+  min-width: 32px;
+}
+
+/* 子项目 */
+.price-table-card .price-item.price-sub {
+  font-size: 11px;
+  color: #5b21b6;
+  padding-left: 20px;
+  position: relative;
+  opacity: 0.85;
+}
+
+.price-table-card .price-item.price-sub::before {
+  content: '├';
+  position: absolute;
+  left: 6px;
+  color: rgba(139, 92, 246, 0.6);
+  font-size: 9px;
+}
+
+/* VIP价格项 */
+.price-table-card .price-item.price-item-vip {
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  color: #4a0082;
+  border-radius: 14px;
+  padding: 6px 10px;
+  margin-top: 4px;
+  font-weight: 800;
+  box-shadow: 0 3px 10px rgba(251, 191, 36, 0.4);
+}
+
+.price-table-card .price-item.price-item-vip .price-emoji {
+  font-size: 15px;
+}
+
+.price-table-card .price-item.price-item-vip .price-main {
+  font-size: 16px;
+}
+
+.price-table-card .price-item.price-item-vip .price-emoji {
+  font-size: 18px;
+}
+
+.price-table-card .price-item.price-item-vip .price-main {
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.price-table-card .price-desc {
+  font-weight: 500;
+}
+
+.price-table-card .price-label {
+  font-weight: 500;
+}
+
+.price-table-card .price-value {
+  background: #fffbe6;
+  color: #d97706;
+  border-radius: 8px;
+  padding: 0 6px;
+  font-weight: bold;
+  margin-left: 4px;
+  font-size: 14px;
+}
+
+.price-table-card .price-emoji {
+  font-size: 15px;
+  margin-right: 4px;
+  flex-shrink: 0;
+}
+
+/* ========================
+   手势识别控制面板样式
+   ======================== */
+
+/* 手势控制面板切换按钮 */
+.gesture-toggle-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  transition: all 0.3s ease;
+  z-index: 999;
+}
+
+.gesture-toggle-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+.gesture-toggle-btn:active {
+  transform: scale(0.95);
+}
+
+.gesture-toggle-btn svg {
+  width: 28px;
+  height: 28px;
+}
+
+/* 手势控制面板 */
+.gesture-control-panel {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.9);
+  width: 90%;
+  max-width: 380px;
+  background: linear-gradient(145deg, #ffffff, #f8f9ff);
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.gesture-control-panel.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.gesture-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.gesture-title {
+  font-size: 18px;
+  font-weight: 600;
+  font-family: 'Zen Maru Gothic', sans-serif;
+}
+
+.gesture-close {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  font-size: 28px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  line-height: 1;
+}
+
+.gesture-close:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: rotate(90deg);
+}
+
+/* 摄像头容器 */
+.camera-container {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4/3;
+  background: #1a1a2e;
+  overflow: hidden;
+}
+
+.gesture-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scaleX(-1);
+}
+
+.gesture-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transform: scaleX(-1);
+}
+
+/* 摄像头覆盖层 */
+.camera-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(26, 26, 46, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  transition: opacity 0.3s ease;
+}
+
+.camera-overlay.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.overlay-content {
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.hand-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.1); opacity: 0.8; }
+}
+
+.overlay-content p {
+  font-size: 14px;
+  margin: 8px 0;
+  font-family: 'Zen Maru Gothic', sans-serif;
+}
+
+.overlay-content .hint {
+  font-size: 12px;
+  color: #a0a0a0;
+  margin-top: 12px;
+}
+
+/* 检测指示器 */
+.detection-indicator {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 20px;
+  z-index: 20;
+}
+
+.indicator-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ff4444;
+  transition: background 0.3s ease;
+}
+
+.detection-indicator.active .indicator-dot {
+  background: #44ff44;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.indicator-text {
+  color: white;
+  font-size: 12px;
+  font-family: 'Zen Maru Gothic', sans-serif;
+}
+
+/* 控制按钮 */
+.gesture-controls {
+  display: flex;
+  gap: 12px;
+  padding: 20px 24px;
+  justify-content: center;
+}
+
+.gesture-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.gesture-btn-start {
+  background: linear-gradient(135deg, #44ff44 0%, #00cc00 100%);
+  color: white;
+  box-shadow: 0 4px 15px rgba(68, 255, 68, 0.3);
+}
+
+.gesture-btn-start:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(68, 255, 68, 0.4);
+}
+
+.gesture-btn-stop {
+  background: linear-gradient(135deg, #ff4444 0%, #cc0000 100%);
+  color: white;
+  box-shadow: 0 4px 15px rgba(255, 68, 68, 0.3);
+}
+
+.gesture-btn-stop:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 68, 68, 0.4);
+}
+
+.gesture-btn:active {
+  transform: translateY(0);
+}
+
+/* 手势状态 */
+.gesture-status {
+  display: flex;
+  justify-content: space-around;
+  padding: 16px 24px;
+  background: rgba(102, 126, 234, 0.1);
+  border-radius: 12px;
+  margin: 0 24px 16px;
+}
+
+.status-item {
+  text-align: center;
+}
+
+.status-label {
+  display: block;
+  font-size: 12px;
+  color: #666;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  margin-bottom: 4px;
+}
+
+.status-value {
+  font-size: 18px;
+  font-weight: 600;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  color: #667eea;
+}
+
+.status-value.detected {
+  color: #44cc44;
+}
+
+/* 使用说明 */
+.gesture-instructions {
+  padding: 16px 24px 24px;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 12px;
+  margin: 0 24px 24px;
+}
+
+.gesture-instructions h4 {
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.gesture-instructions ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.gesture-instructions li {
+  font-size: 13px;
+  color: #666;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  padding: 6px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* 响应式设计 */
+@media (max-width: 480px) {
+  .gesture-control-panel {
+    width: 95%;
+    max-width: none;
+  }
+
+  .gesture-controls {
+    flex-direction: column;
+    padding: 16px 20px;
+  }
+
+  .gesture-btn {
+    width: 100%;
+  }
+
+  .hand-icon {
+    font-size: 48px;
+  }
+
+  .overlay-content p {
+    font-size: 12px;
+  }
+}
+
+/* 滚动反馈动画 */
+.scroll-feedback {
+  position: fixed;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 12px 20px;
+  background: rgba(102, 126, 234, 0.9);
+  color: white;
+  border-radius: 12px;
+  font-size: 14px;
+  font-family: 'Zen Maru Gothic', sans-serif;
+  z-index: 1001;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.2s ease;
+}
+
+.scroll-feedback.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.scroll-feedback.up {
+  background: rgba(68, 204, 68, 0.9);
+}
+
+.scroll-feedback.down {
+  background: rgba(255, 136, 0, 0.9);
+}
